@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Fraunces:wght@700&display=swap');
+:root{
+  --Green-500:hsl(158, 36%, 37%);
+  --Green-700:hsl(158, 42%, 18%);
+  --Black:hsl(212, 21%, 14%);
+  --Grey:hsl(228, 12%, 48%);
+  --Cream:hsl(30, 38%, 92%);
+  --White:hsl(0, 0%, 100%);
+}
+*{
+  margin: 0;
+  padding:0 ;
+  box-sizing: border-box;
+  border-radius: 10px;
+  
+
+}
+ body{
+  padding: 0%;
+  margin: 0%;
+ display: flex;
+  justify-content: center;
+  align-items: center;
+    height: 100vh; 
+  background-color: var(--Cream);
+}
+    
+.parent{
+  width: 650px;
+ display:flex;
+ flex-direction: row;
+  background-color: var(--White);
+ 
+}
+.child{
+  width: 50%;
+ 
+}
+.child img {
+  max-width: 100%;
+  width: 100%;
+  display: block;
+}
+.child p{
+  font-family:Montserrat;
+  font-weight:500, 700;
+  text-align:left;
+  color:var(--Grey);
+}
+.child h1{
+  font-family:Fraunces;
+  font-weight: 700;
+  
+
+}
+.child div p{
+margin:30px 32px 30px 32px ;
+}
+.in h1{
+margin:30px 32px 30px 32px ;
+
+}
+.child pre{
+   font-family:Montserrat;
+  font-weight:500, 700;
+  color: var(--Grey);
+  margin-left: 10px;
+  margin-right:20px;
+
+}
+.dolar{
+  display: flex; 
+  gap:17px;
+  align-items: center;
+margin:30px 32px 30px 32px ;
+}
+  
+.left{
+  color: var(--Green-500);
+  font-weight:700;
+  font-size:30px;
+  font-family:Fraunces;
+}
+.right{
+  color: var(--Grey);
+  font-size: small;
+   font-family:Montserrat;
+}
+.box{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: var(--Green-700);
+  height: 35px;
+   margin:10px 12px 10px 12px ;
+}
